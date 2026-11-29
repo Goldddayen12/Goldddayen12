@@ -49,3 +49,6 @@
   <img src="https://github-readme-stats-fast.vercel.app/api?username=Goldddayen12&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84&text_color=C9D1D9" alt="GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Goldddayen12&layout=compact&hide_border=true&bg_color=0D1117&title_color=3DDC84&text_color=C9D1D9" alt="Top Languages" />
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Goldddayen12/Goldddayen12/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</p>
